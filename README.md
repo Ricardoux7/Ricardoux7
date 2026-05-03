@@ -1,7 +1,7 @@
 
 # Hey, I'm Ricardo!
 
-I'm a computer Engineer | Full-Stack Web Developer | Enthusiast about robotics from Venezuela
+I'm a computer Engineer | Full-Stack Web Developer | Enthusiast about robotics from Venezuela.
 
 I'm a developer with a strong interest in building scalable and efficient digital solutions. Currently, I'm focus on the JavaScript ecosystem, but I'm alwaus exploring new fronteries, from robotics automation to data analysis.
 
@@ -31,7 +31,7 @@ I'm a developer with a strong interest in building scalable and efficient digita
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-senior-26456a288?utm_source=share_via&utm_content=profile&utm_medium=member_android/)
 [![Instagram](https://img.shields.io/badge/instagram-e1306c?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ricardoux7?igsh=MTc3M2p1OTducWh6aw==)
 ## About me
-👩‍💻 I'm currently work as a mentor for a robotics team that competes in the FIRST Tech Challenge
+👩‍💻 I currently work as a mentor for a robotics team that competes in the FIRST Tech Challenge
 
 🧠 I'm currently learning new skills for improving my repertoire
 
